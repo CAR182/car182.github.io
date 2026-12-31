@@ -2,7 +2,7 @@
   "name": "personal",
   "version": "0.1.0",
   "private": true,
-  "homepage": "http:car182.github.io",
+  "homepage": "https:car182.github.io",
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
