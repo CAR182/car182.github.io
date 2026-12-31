@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/static/css/main.fbf7463c.css",
-    "main.js": "/static/js/main.1d87de8c.js",
-    "index.html": "/index.html",
-    "main.fbf7463c.css.map": "/static/css/main.fbf7463c.css.map",
-    "main.1d87de8c.js.map": "/static/js/main.1d87de8c.js.map"
+    "main.css": "/car182.github.io/static/css/main.fbf7463c.css",
+    "main.js": "/car182.github.io/static/js/main.486a31f0.js",
+    "index.html": "/car182.github.io/index.html",
+    "main.fbf7463c.css.map": "/car182.github.io/static/css/main.fbf7463c.css.map",
+    "main.486a31f0.js.map": "/car182.github.io/static/js/main.486a31f0.js.map"
   },
   "entrypoints": [
     "static/css/main.fbf7463c.css",
-    "static/js/main.1d87de8c.js"
+    "static/js/main.486a31f0.js"
   ]
 }
